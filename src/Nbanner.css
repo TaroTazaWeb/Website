@@ -1,0 +1,68 @@
+.Nbanner-row-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 40px 20px;
+  background-color: #E5F1E5;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ gap: 1rem;
+}
+
+.Nbanner-col-1,
+.Nbanner-col-2,
+.Nbanner-col-3,
+.Nbanner-col-4{
+    margin-inline-start: 7rem;
+    margin-inline-end: 7rem;
+    
+}
+
+
+.Nbanner-col-1:hover,
+.Nbanner-col-2:hover,
+.Nbanner-col-3:hover,
+.Nbanner-col-4:hover {
+  transform: translateY(1.1rem);
+}
+
+.Nbanner-col-1 img,
+.Nbanner-col-2 img,
+.Nbanner-col-3 img,
+.Nbanner-col-4 img {
+  width: auto;
+  height: auto;
+
+}
+
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .Nbanner-col-1,
+  .Nbanner-col-2,
+  .Nbanner-col-3,
+  .Nbanner-col-4 {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .Nbanner-row-main {
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .Nbanner-col-1,
+  .Nbanner-col-2,
+  .Nbanner-col-3,
+  .Nbanner-col-4 {
+    flex: 1 1 100%;
+  }
+}

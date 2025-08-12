@@ -1,0 +1,117 @@
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+section {
+    padding: 20px;
+    margin-top: auto;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .BannerWrapper {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 100%;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .Banner1,
+  .Banner2 {
+    position: relative;
+    flex: 1 1 45%;
+    min-width: 550px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .Banner1 img,
+  .Banner2 img {
+    width: 100%;
+    display: block;
+   }
+  .Banner1 img:hover,
+  .Banner2 img:hover
+  {
+  transform: scale(1.1); 
+  }
+  .c1,
+  .c2 {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    z-index: 2;
+  }
+  
+  .c1 p,
+  .c2 p {
+    font-size: 1rem;
+    font-weight: 600;
+    margin:2px;
+    color: #e57745;
+  }
+  
+  .c1 h1,
+  .c2 h1 {
+    font-size: 1.8rem;
+    margin: 10px 0;
+    color: #214f2a;
+  }
+  
+  button {
+    
+    background-color: #f8cb46;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    margin:6px;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 1.7;
+    padding: 10px 20px;
+    text-shadow: none;
+  
+  }
+  
+  button:hover {
+    background-color: #e66f3a;
+    color: white;
+  }
+  
+  /* Responsive Design */
+  @media screen and (max-width: 768px) {
+    .BannerWrapper {
+      flex-direction: column;
+      gap: 30px;
+    }
+  
+    .c1,
+    .c2 {
+      top: 15px;
+      left: 15px;
+    }
+  
+    .c1 h1,
+    .c2 h1 {
+      font-size: 1.5rem;
+    }
+  
+    .c1 p,
+    .c2 p {
+      font-size: 0.9rem;
+    }
+  
+    button {
+      padding: 8px 16px;
+      font-size: 0.9rem;
+    }
+  }
+  

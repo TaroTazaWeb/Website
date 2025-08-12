@@ -1,0 +1,79 @@
+section {
+    padding: 3rem 1rem;
+    max-width: 100%;
+    margin: auto;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  
+  .t h6 {
+    color: #e5533d;;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  
+  .t h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #204f29;
+    margin-bottom: 2rem;
+  }
+  
+  
+  .b {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  
+  .b button {
+    padding: 0.7rem 1.4rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    background-color: #f8cb46;
+    color:black;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .b button:hover {
+    background-color: #e5533d;
+    transform: translateY(-2px);
+    color: white;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .t h1 {
+      font-size: 2rem;
+    }
+  
+    .b button {
+      font-size: 0.95rem;
+      padding: 0.6rem 1.2rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .t h1 {
+      font-size: 1.6rem;
+    }
+  
+    .b {
+      flex-direction: column;
+      align-items: center;
+      gap: 0.8rem;
+    }
+  
+    .b button {
+      width: 90%;
+      max-width: 300px;
+    }
+  }
+  
